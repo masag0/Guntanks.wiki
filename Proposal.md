@@ -21,4 +21,33 @@ Guntanks! will be a simplified clone of popular turn based tank games like Worms
 ## Implementation Timeline
 
 ### Day 1
-- [ ] 
+- [ ] Implement gravity
+- [ ] Collision detection
+- [ ] Rotation
+- [ ] Movement of tanks
+- [ ] Creation of non destructible terrain
+
+### Day 2
+- [ ] Allow tanks to fire
+- [ ] Kinematics for artillery shells
+- [ ] Health for tanks
+- [ ] Turn based gameplay
+
+### Day 3
+- [ ] Destructible terrain
+- [ ] Wind
+- [ ] More types of shells
+- [ ] UX/UI for shooting, including power and angle
+
+### Day 4
+- [ ] Implement 2-4 players on local multiplayer
+- [ ] Improve graphics with sprites and better images for terrain
+- [ ] Improves graphics for UI
+
+## Bonus Features
+- [ ] Items
+- [ ] Queue system that takes items and movement into account for next turn delay
+- [ ] More types of tanks and ammo
+- [ ] Different stages
+- [ ] Different game modes (Solo vs Teams)
+- [ ] Online multiplayer
